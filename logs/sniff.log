@@ -1,0 +1,6 @@
+2025-05-03 01:21:25,715 - INFO - Scapy sniffer started
+2025-05-03 01:21:25,715 - ERROR - Unexpected error: Sniffing and sending packets is not available at layer 2: winpcap is not installed. You may use conf.L3socket or conf.L3socket6 to access layer 3
+2025-05-03 01:26:54,834 - INFO - Scapy sniffer started
+2025-05-03 01:26:54,835 - ERROR - Unexpected error: Sniffing and sending packets is not available at layer 2: winpcap is not installed. You may use conf.L3socket or conf.L3socket6 to access layer 3
+2025-05-03 01:27:01,639 - INFO - Raw socket sniffer started.
+2025-05-03 01:27:01,639 - ERROR - Unexpected error: module 'socket' has no attribute 'AF_PACKET'
